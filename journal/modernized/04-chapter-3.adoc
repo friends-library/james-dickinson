@@ -33,10 +33,10 @@ As he bore a faithful testimony in word and doctrine, his conduct was agreeable 
 He was also zealous in his testimony against tithes: for non-payment of a small modus,
 he was prosecuted in the Court of Exchequer, and suffered imprisonment sixteen years:
 which suffering he bore without murmuring; and often said,
-"`He never enjoyed more of the Lord`'s favour than in his confinement.`"
+'`He never enjoyed more of the Lord`'s favour than in his confinement.`'
 In his last illness he frequently signified that nothing stood in his way,
 and that he had the full evidence of joy and peace.
-He died in the year 1731, aged upwards of 78, having been a minister about 50 year.`"
+He died in the year 1731, aged upwards of 78, having been a minister about 50 years.`"
 --__Testimony of Cumberland Quarterly Meeting.__]
 into the north, having meetings at places where none had been before;
 to which an abundance of people came, both English and Irish:
@@ -66,7 +66,7 @@ After the meeting we went to Newtown-Limavady, and lodged at an inn:
 the people were very hard and dark as to true religion,
 being puffed up with airy notions, so that we found little place there.
 Then we travelled to Dungivin, lodged at an inn,
-and got a house to have a meeting in the next day but
+and got a house to have a meeting in the next day; but
 in the morning there was a paper put upon the door,
 and all people forbidden thereby to go into that house, except the king`'s officers.
 So we kept the meeting without doors, although it was in the depth of winter;
@@ -79,7 +79,7 @@ From there we travelled towards Londonderry; lodged at an inn,
 and had a comfortable meeting that evening.
 Next day we went into the city in order to have a meeting:
 many of the magistrates being Presbyterians, were very envious,
-and threatened to put us in prison but we kept our meeting in the love of Christ.
+and threatened to put us in prison; but we kept our meeting in the love of Christ.
 The governor, several officers, and soldiers, came to the meeting,
 showed kindness towards us, and restrained the rabble.
 I had to warn the people to repent of their wickedness,
@@ -349,12 +349,12 @@ that he followed me, and cried out in great rage, that I was a deceiver,
 and was going to delude the people.
 I stopped my horse, and asked him what he had to charge me with,
 I being a stranger to him, and he to me?
-But he cried.
+But he cried,
 "`Give me Scripture, or else I will not believe what you say.`"
 Seeing him full of envy, I told him I had a Scripture for him, if he would hear it,
 which was, "`Give not that which is holy unto the dogs,
 neither cast you your pearls before swine, lest they trample them under their feet,
-and turn again and rend you,`"--Matt. 7: 6;
+and turn again and rend you,`"--Matt. 7:6;
 which smote him so to the heart, that he was confounded, and left me.
 
 When we got to Dumfries we had a meeting in the streets,^
@@ -388,13 +388,13 @@ We had sweet comfort and refreshment one in another at our quarters.`"
 where some of the people were sober, but others very rude.
 I warned them to repent and turn to the Lord
 while he strove with them by his Holy Spirit,
-lest the day of their visitation should pass over: declaring unto them.
-That the Lord was angry with the wicked every day;
+lest the day of their visitation should pass over: declaring unto them
+that the Lord was angry with the wicked every day;
 and if they did not repent of their wickedness, all their talk of God, Christ,
 and religion would be in vain:
 for so long as people go on in rebellion against God`'s Holy Spirit,
 and give up their hearts to wickedness, their offerings are an abomination to him;
-as they might read in Isaiah, chap. 46.
+as they might read in Isaiah, chap. 66.
 
 After the meeting, I had discourse with several people at the inn where we lodged.
 From there proceeded on my journey towards Port Patrick,
@@ -408,8 +408,8 @@ and stayed there the first-day.
 A concern came upon me to go into the streets.
 I went, and the Friends along with me; we sat down in the market cross,
 (it being before the door of their worship house;) and when the people came forth,
-it was upon me to pray unto the Lord on their behalf.
-That he would be pleased to open their understandings,
+it was upon me to pray unto the Lord on their behalf,
+that he would be pleased to open their understandings,
 and give them the knowledge of himself, and their own states and conditions.
 The priest and people came crowding about me.
 Afterwards I stood up, and declared the way of life and salvation to them;
@@ -871,7 +871,7 @@ We gave him money for his kind entertainment: he told us he had entertained many
 but never had taken anything before:
 we told him we were not willing to be chargeable to any, but would freely pay him.
 
-We travelled to Patnxent River, and had a meeting on the first-day:
+We travelled to Patuxent River, and had a meeting on the first-day:
 it was a day of visitation to the youth, whose hearts were opened by the love of God,
 in which we laboured to turn their minds to his teaching.
 We made a thorough visit on the western shore:
@@ -911,7 +911,7 @@ Friends were settled in the meeting before we went in:
 the Lord`'s power overshadowed the meeting in a wonderful manner,
 so that we were sweetly comforted together.
 After this meeting, I parted with my dear companion, Thomas Wilson, in the love of God,
-and went with Friends to Dublin, The next day, had a meeting to satisfaction:
+and went with Friends to Dublin. The next day, had a meeting to satisfaction:
 after which I took shipping, sailed that night, and landed next evening at Whitehaven,
 and was at our own meeting at Pardshaw-Cragg;
 where Friends were glad to see me returned safely from so long a journey;
@@ -921,7 +921,7 @@ In all this voyage and journey, we were highly favoured with health for the most
 and way was made for us far beyond what we could expect;
 having travelled by sea and land about 12,000 miles.
 At my return home, I found my wife and family well, for which I was truly thankful:
-the Lord who separated us for his name sake,
+the Lord who separated us for his name`'s sake,
 brought us together again to our great comfort; which caused us to admire his goodness,
 and to bless his most worthy name.
 
@@ -941,7 +941,7 @@ A concern increased in my mind for the peace and welfare of the church,
 and that everything might be kept out which would hurt the
 growth and prosperity thereof. We were greatly exercised in our
 county with many filthy and unclean spirits;
-and much abused by them both in meetings and out of meetings,
+and much abused by them both in meetings and out of meetings.
 I went to the yearly meeting for the northern counties, held at Chester,
 which was to the satisfaction and comfort of Friends.
 
@@ -1151,7 +1151,7 @@ During his illness, among other sweet expressions he said,
 there is a place of rest prepared for my soul.
 Oh! It is good to make use of time.
 I rejoice that I die in unity with my friends, and that the Lord is now near me.`'
-He died in the year 1734, and thirty-seventh of his age.`"
+He died in the year 1734, and the thirty-seventh of his age.`"
 --__Testimony of Cumberland Quarterly meeting.__]
 a Friend of our meeting, who had the like concern with me.
 We travelled through Lancashire, and the west parts of England, as far as the Land`'s end:
